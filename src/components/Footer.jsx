@@ -1,7 +1,7 @@
 import React from 'react'
 
 const links = {
-  Services: ['Dental Implants', 'Teeth Whitening', 'Orthodontics', 'Root Canal', 'Cosmetic Dentistry', 'Pediatric Dentistry'],
+  Services: ['Dental Checkups', 'Teeth Whitening', 'Orthodontics', 'Smile Design', 'Dental Implants', 'Emergency Care'],
   'Quick Links': ['About Us', 'Our Doctors', 'Before & After', 'Testimonials', 'Contact Us', 'Emergency Care'],
 }
 
@@ -24,13 +24,13 @@ export default function Footer() {
               </div>
             </div>
             <p className="text-white/40 text-sm leading-relaxed mb-6 max-w-xs">
-              Cairo's premier destination for cosmetic and comprehensive dental care. Where your smile is our greatest achievement.
+              Alexandria's trusted destination for modern dental care. Where your smile is our greatest achievement.
             </p>
             <div className="flex gap-3">
               {/* Social icons */}
               {[
-                { href: '#', label: 'Facebook', d: 'M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z' },
-                { href: '#', label: 'Instagram', d: 'M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z M4 6a2 2 0 100-4 2 2 0 000 4z', isLinkedin: true },
+                { href: 'https://facebook.com', label: 'Facebook', d: 'M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z' },
+                { href: 'https://instagram.com', label: 'Instagram', d: 'M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z M4 6a2 2 0 100-4 2 2 0 000 4z', isLinkedin: true },
               ].map((s, i) => (
                 <a key={i} href={s.href}
                   className="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center text-white/50 hover:text-teal-400 hover:bg-white/20 transition-all">
